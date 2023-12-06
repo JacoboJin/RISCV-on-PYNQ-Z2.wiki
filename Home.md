@@ -23,6 +23,6 @@ deb-src http://mirrors.163.com/ubuntu-ports/ jammy-backports main restricted uni
 
 Answer: This is because we try to move riscv-gnu-toolchain(downloaded by windows) to the linux system of pynq. Maybe it may be caused by insufficient execution permissions for some `configure` files. And we have not found the solution.
 
-**So the good method is downloading the riscv-gnu-toolchain on pynq board or linux.**
+_So the good method is downloading the riscv-gnu-toolchain on pynq board or linux._
 
 ---
